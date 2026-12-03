@@ -54,4 +54,4 @@ Only scan systems you own or have written permission to assess.
 
 ## License
 
-No license has been chosen yet; add a `LICENSE` file before sharing publicly.
+No license require, Just leavae a comment if you like it.
